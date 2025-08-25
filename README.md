@@ -55,5 +55,8 @@ This project was implemented as part of an **MSc Databases & Data Management mod
 to demonstrate how a data warehouse can be used to **analyze flight punctuality, delays, and cancellations** for strategic insights.  
 
 ---
+Star Schema Diagram:
+<img width="940" height="706" alt="image" src="https://github.com/user-attachments/assets/d23ae7f8-8dee-42d7-bb74-edbe6bffe1ba" />
+
 
 ✅ This repo showcases both **technical SQL implementation** and **BI/Analytics deliverables**.
